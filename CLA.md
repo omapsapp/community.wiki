@@ -1,0 +1,1 @@
+This project doesn't use Contributor License Agreement anymore. Please feel free to add your name to [CONTRIBUTORS](https://github.com/omapsapp/omapsapp/blob/master/CONTRIBUTORS) file if you contributed a pull request.
