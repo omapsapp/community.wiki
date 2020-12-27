@@ -8,9 +8,8 @@
 
 [**Guidelines**](Guidelines)
 
-[**Infrastructure**](Infrastructure)
-
 [**Governance**](Governance)
 
-[**Assets**](Assets)
+[**Infrastructure**](Infrastructure)
+
 
