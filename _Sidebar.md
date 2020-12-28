@@ -4,13 +4,13 @@
 
 [**Communication**](Communication)
 
-[**Contributing**](Contributing)
-
-[**Guidelines**](Guidelines)
+[**Members**](Members)
 
 [**Governance**](Governance)
 
-[**Members**](Members)
+[**Contributing**](Contributing)
+
+[**Guidelines**](Guidelines)
 
 [**Infrastructure**](Infrastructure)
 
