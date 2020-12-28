@@ -1,10 +1,10 @@
 ## Slack
 
-You can [request an invitation to our Slack](https://slack.omaps.org/).
+You can [request an invitation to our Slack](https://slack.omaps.app/).
 
 ## Telegram
 
-You can join [our group on Telegram](https://t.me/originalmapsmegroup).
+You can join [our group on Telegram](https://telegram.omaps.app/).
 
 ## Zoom
 
