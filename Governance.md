@@ -1,4 +1,4 @@
-OMaps Project (omaps.org) is an independent open-source project and not controlled by any single company.
+OMaps Project (omaps.app / omaps.org) is an independent open-source project and not controlled by any single company.
 
 # The Governing Board
 
@@ -34,4 +34,4 @@ The initial OMaps.app board will be made up of original MAPS.ME contributors and
 Roman Tsisyk commits to create the governing board before the end of 2021.
 
 # See Also
-- [Project Members](Members).
+- [Project Members](Members)
