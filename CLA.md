@@ -1,6 +1,7 @@
 ## CLA vs DCO
 
-This project doesn't use Contributor License Agreement anymore. It is often easier to get started contributing under a DCO than a CLA.
+This project uses **Developers Certificate of Origin (DCO)** instead of **Contributor License Agreement (CLA)**. 
+It is often easier to get started contributing under a DCO than a CLA.
 
 When one is developing software for a company they need to have the company sign the Corporate CLA prior to submitting contributions. That means there is a step after the business decides to contribute where legal documents need to be signed and exchanged. Once this is done there are steps to associate people with those legal documents. All of this takes time. In some companies this process can take weeks or longer.
 
