@@ -10,6 +10,8 @@
 
 [**Governance**](Governance)
 
+[**Members**](Members)
+
 [**Infrastructure**](Infrastructure)
 
 
