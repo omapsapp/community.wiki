@@ -1,5 +1,7 @@
 [**Home**](Home)
 
+[**Motivation**](Motivation)
+
 [**Roadmap**](Roadmap)
 
 [**Communication**](Communication)
