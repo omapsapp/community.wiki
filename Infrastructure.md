@@ -14,6 +14,6 @@ WIP
 - https://github.com/omapsapp/ - GitHub Organization
 - https://gitlab.com/omapsapp/ - GitLab Group
 - https://omapsapp.slack.com/ - Slack Community
-- https://twitter.com/omaps - Twitter Account
+- https://twitter.com/omapsapp - Twitter Account
 
 The goal is transfer all intangible assets such as domain names, trademarks and licenses will be transferred to [SPI](https://www.spi-inc.org/) for protection.
