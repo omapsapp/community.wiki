@@ -33,4 +33,5 @@ The initial OMaps.app board will be made up of original MAPS.ME contributors and
 [Roman Tsisyk](https://github.com/rtsisyk) plays a role of an interim project manager until board is formed.
 Roman Tsisyk commits to create the governing board before the end of 2021.
 
-- [Roman Tsisyk](https://github.com/rtsisyk) (interim project manager && chair) - till 2021-12-31.
+# See Also
+- [Project Members](Members).
