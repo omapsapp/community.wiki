@@ -10,9 +10,7 @@
 
 [**Governance**](Governance)
 
-[**Contributing**](Contributing)
-
-[**Guidelines**](Guidelines)
+[**Contributing**](https://github.com/omapsapp/omapsapp/blob/docs/docs/CONTRIBUTING.md)
 
 [**Infrastructure**](Infrastructure)
 
